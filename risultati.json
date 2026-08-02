@@ -1,0 +1,46 @@
+{
+  "eseguito_il": "2026-08-01",
+  "n_paesi": 25,
+  "spearman_rho": 0.5108,
+  "spearman_ic95": [
+    0.0889,
+    0.7538
+  ],
+  "spearman_p": 0.009077,
+  "pearson_r": 0.6138,
+  "pearson_ic95": [
+    0.3466,
+    0.8083
+  ],
+  "soglia_supporto": 0.4,
+  "soglia_rifiuto": 0.2,
+  "esito_secondo_soglie_preregistrate": "H1 SUPPORTATA",
+  "paesi_in_controtendenza": 8,
+  "valori_non_definitivi": 24,
+  "seme_casuale": 20260801,
+  "provenienza": {
+    "divario_retributivo": {
+      "origine": "fonte terza",
+      "ente": "Eurostat",
+      "dataset": "earn_gr_gpgr2",
+      "descrizione": "Gender pay gap in unadjusted form by NACE Rev. 2 activity",
+      "filtro": "nace_r2=B-S, unit=PC, time=2023",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_gr_gpgr2?format=JSON&lang=EN&nace_r2=B-S&time=2023",
+      "aggiornamento_dichiarato_dalla_fonte": "2026-02-26",
+      "data_estrazione": "2026-08-01"
+    },
+    "occupazione_femminile": {
+      "origine": "fonte terza",
+      "ente": "Eurostat",
+      "dataset": "lfsi_emp_a",
+      "descrizione": "Employment and labour force by sex and age - annual data",
+      "filtro": "sex=F, age=Y20-64, unit=PC_POP, indic_em=EMP_LFS, time=2023",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?format=JSON&lang=EN&sex=F&age=Y20-64&unit=PC_POP&indic_em=EMP_LFS&time=2023",
+      "aggiornamento_dichiarato_dalla_fonte": "2026-06-11",
+      "data_estrazione": "2026-08-01"
+    },
+    "correlazioni_e_intervalli": {
+      "origine": "calcolata da questo script, ricomputabile"
+    }
+  }
+}
