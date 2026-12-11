@@ -42,5 +42,23 @@
     "correlazioni_e_intervalli": {
       "origine": "calcolata da questo script, ricomputabile"
     }
+  },
+  "contro_verifica_sensibilita": {
+    "tipo": "analisi post-hoc di sensibilita', non pre-registrata",
+    "descrizione": "Esclusi i paesi con occupazione femminile sotto il 70% (Italia, Romania, Spagna, Croazia), l'associazione fra divario retributivo e occupazione femminile non e' piu' rilevabile.",
+    "criterio_esclusione": "occupazione_femminile_2023 < 70%",
+    "paesi_esclusi": [
+      "IT",
+      "RO",
+      "ES",
+      "HR"
+    ],
+    "n_paesi_sottocampione": 21,
+    "spearman_rho": 0.2158,
+    "spearman_ic95": [
+      -0.297,
+      0.619
+    ],
+    "esito": "l'intervallo di confidenza al 95% include lo zero: associazione non rilevabile nel sottocampione"
   }
 }
