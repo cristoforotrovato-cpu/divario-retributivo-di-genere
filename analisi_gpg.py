@@ -65,7 +65,7 @@ SOGLIA_SUPPORTO = 0.40      # rho >= questo, con IC95 sopra lo zero -> H1 suppor
 SOGLIA_RIFIUTO = 0.20       # rho <= questo, oppure IC che include lo zero -> H1 non supportata
 N_MINIMO = 15               # sotto questa numerosita' l'analisi non si riporta
 N_BOOTSTRAP = 10_000
-SEED = 20260801             # seme fissato: il risultato e' riproducibile bit per bit
+SEED = 20260801             # seme fissato: valori identici a ogni esecuzione, a parita' di versioni delle librerie
 
 # ----------------------------------------------------------------------------
 # DATI  (istantanea verificata: dati Eurostat 2023, estratti il 1 agosto 2026 e codificati in questo file; nessun recupero dal vivo)
