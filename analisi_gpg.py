@@ -68,7 +68,7 @@ N_BOOTSTRAP = 10_000
 SEED = 20260801             # seme fissato: il risultato e' riproducibile bit per bit
 
 # ----------------------------------------------------------------------------
-# DATI  (istantanea verificata; lo script tenta prima il recupero dal vivo)
+# DATI  (istantanea verificata: dati Eurostat 2023, estratti il 1 agosto 2026 e codificati in questo file; nessun recupero dal vivo)
 # ----------------------------------------------------------------------------
 # Divario retributivo di genere non corretto, % , 2023, NACE B-S
 GPG_2023 = {
